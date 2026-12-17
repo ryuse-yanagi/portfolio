@@ -11,11 +11,6 @@ if (!project) {
     statusMessage: 'Project not found',
   })
 }
-
-useSeoMeta({
-  title: `${project.name} | Portfolio`,
-  description: project.summary.join(''),
-})
 </script>
 
 <template>

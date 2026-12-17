@@ -7,11 +7,6 @@ import {
   projects,
   techStackRows,
 } from '~/data/site'
-
-useSeoMeta({
-  title: 'Portfolio',
-  description: 'ryuse-yanagiのポートフォリオ。志望職種はクラウドエンジニア。',
-})
 </script>
 
 <template>

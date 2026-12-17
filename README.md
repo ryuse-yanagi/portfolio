@@ -1,30 +1,13 @@
 # Portfolio
 
-これまでの実務経験や技術的な取り組み、個人開発プロジェクトを通じて、  
-クラウドエンジニアを目指す自身のスキルや知識を紹介するポートフォリオサイトです。
-
 ## 公開URL
 
 https://ryuse-yanagi.github.io/portfolio/
-
-## スクリーンショット
-
-### トップページ
-
-![トップページ](screenshots/home.png)
-
-### プロジェクト詳細ページ
-
-![プロジェクト詳細（概要）](screenshots/workmana-overview.png)
-
-![プロジェクト詳細（システムアーキテクチャ）](screenshots/workmana-architecture.png)
 
 ## コンテンツ
 
 ### トップページ
 
-* 基本情報
-* 自己紹介
 * 経歴
 * 実務経験
 * 技術スタック

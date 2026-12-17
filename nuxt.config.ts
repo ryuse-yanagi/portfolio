@@ -10,7 +10,7 @@ export default defineNuxtConfig({
       meta: [
         {
           name: 'description',
-          content: 'クラウドエンジニア志望のポートフォリオ',
+          content: 'ポートフォリオ',
         },
       ],
       link: [

@@ -7,7 +7,7 @@
     </main>
     <footer class="site-footer">
       <div class="container">
-        <p>Cloud Engineer Portfolio</p>
+        <p>Portfolio</p>
       </div>
     </footer>
   </div>
