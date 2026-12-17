@@ -37,14 +37,6 @@ export type ExperienceGroup = {
 
 export const basicInfoRows: InfoRow[] = [
   { label: '名前', value: 'Ninomiya' },
-  { label: '志望職種', value: 'IT コンサルタント' },
-  {
-    label:
-      '目指すキャリア',
-    value:
-      `技術的な知見と業務理解の両面から顧客の課題を捉え、
-      要件整理・ソリューションの提案・設計・導入まで一貫して支援できる IT コンサルタントを目指しています。`
-  },
   { label: '学習中の資格', value: 'IT ストラテジスト' },
 ]
 

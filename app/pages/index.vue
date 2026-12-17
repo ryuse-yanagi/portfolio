@@ -16,7 +16,7 @@ useSeoMeta({
 
 <template>
   <div class="container page">
-    <section class="home-section" aria-labelledby="basic-heading">
+    <!-- <section class="home-section" aria-labelledby="basic-heading">
       <h2 id="basic-heading">【基本情報】</h2>
       <table class="stack-table">
         <tbody>
@@ -38,7 +38,7 @@ useSeoMeta({
           {{ paragraph }}
         </p>
       </div>
-    </section>
+    </section> -->
 
     <section class="home-section" aria-labelledby="career-heading">
       <h2 id="career-heading">【経歴】</h2>
